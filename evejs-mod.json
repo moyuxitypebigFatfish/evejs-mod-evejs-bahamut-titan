@@ -1,0 +1,53 @@
+{
+  "author": {
+    "id": "au-mwxs4qg1v75i",
+    "keyId": "8596438f3c87",
+    "name": "神秘大肥鱼"
+  },
+  "category": "舰船",
+  "changelog": "泰坦，降临！",
+  "conflicts": [],
+  "delisted": false,
+  "description": "巴哈姆特级泰坦是拥有双泰坦技能加成的超旗舰。来自加达里与大肥鱼研究所的联合研制。于YC128年正式下水。现在，我们拥有了万众臣服的力量！",
+  "displayName": "巴哈姆特级泰坦",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan/releases/download/v1.0.45/evejs-bahamut-titan-1.0.45.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261125.3",
+    "261126.2"
+  ],
+  "featured": false,
+  "highlights": [
+    "巴哈姆特级泰坦是拥有双泰坦技能加成的超旗舰。面板 7 条加达里泰坦操作（展示在米玛塔尔上方）+ 9 条米玛塔尔泰坦操作 + 19 条特有加成；每级加成按角色实际技能等级缩放，技能 0 级时不生效。锁定范围上限 5300 km，面板与实战一致；会战装备（大肥鱼改良型会战装备）、涂装、工业与衍生型继承勒维亚坦级。总览文案采用设定原文。船型：`990023`，克隆自勒维亚坦级 `3764`；16 高 / 16 中 / 16 低（仅巴哈姆特级，扩展槽 flag 写死：低 37–44 / 中 45–52 / 高 65–72，避开铁骑管 159–163、189–193）、6 改装件、30 万 m³ 舰队机库、20 万 m³ 维护舱、150 万 m³ 铁骑舱（10 管铁骑，flag 189–193 保持原样）。",
+    "结构 3,200,000 HP、装甲 3,200,000 HP、护盾 7,500,000 HP；电容 3,840,000 GJ；锁定范围 5300 km（attr76 与上限 attr797 均为 5,300,000，面板与实战锁定上限一致）、46 目标、信号半径 6700 m、分辨率 2900 mm；速度 800 m/s、跃迁 35 AU/s、质量 46,000,000 kg。",
+    "双泰坦技能（3346 加达里泰坦 / 3345 米玛塔尔泰坦）每级加成：射弹炮台伤害 300%/级（加达里）、跟踪 200%/级（双族）、失准 50%/级、最佳射程 50%/级、射速 10%/级（米玛塔尔）；超大型巡航导弹/鱼雷伤害 200%/级、发射器射速 3%/级、爆炸半径 -19%/级、爆炸速度 +300%/级、最大速度 +100%/级；护盾四抗 -8%/级；末日武器伤害 100%/级（双族）；跃迁核心强度 +100/级（双族）。特性面板对 990023 特判，加达里泰坦操作显示在米玛塔尔泰坦操作上方。",
+    "特有加成：超大型巡航导弹/鱼雷伤害 +100%、旗舰射弹炮台伤害 +100%、炮台跟踪 +200%（炮台加成按 Gunnery 3300、导弹加成按 Missile Launcher Operation 3319 匹配，所有炮台/导弹发射器及弹药均实际吃到；面板文案沿用原设定）、轻/重铁骑可用（10 管/10 轻/10 重/5,000,000 容量）、铁骑舰载机伤害与 HP +1000%（`OwnerRequiredSkillModifier` 真生效，覆盖全部轻/重铁骑的炮台/导弹伤害倍率与护盾/装甲/结构）、末日武器运转周期 -75%（配合「末日武器快速发射」V 的 -20%，最终 1 分钟一炮）、会战模式下 50% 常规速度（`5767=-50` + 会战装备组 515 速度因子改写）、克隆舱/跳跃通道/双末日武器/现象发生器可装配、指挥脉冲范围 +500%、装甲板与护盾扩展 +1000%、EWAR 抗性 95%/90%、侵噬链接周期 ×2。",
+    "专用系数位使用客户端已定义、全库未引用且未发布的 16 个空闲属性位（163/454/461/553/573/575/579/590/732/733/773/830/905/956/960/961），不污染全库共用属性、不触发 dogmaAttributes 缺定义；每级缩放器挂在 3346/3345 技能行，op0（×技能等级 280）结算；单修改器/多修改器加成槽见 `tools/patch-client.js` 与 `_local/mods/evejs-bahamut-titan/effect-slots.json`。",
+    "客户端：`types` / `typedogma` / `typelist` / 本地化（zh 与 en-us 双表，自制 messageID 补齐 en-us 供 tooltip 英文名查询）/ `infobubbles` / `skins` / `dogmaeffects` / `requiredskillsfortypes` 由 `tools/patch-client.js` 幂等打入；写入后用 `tools/verify-client.js` 回读核对。16 槽装配窗口 / HUD 与客户端 dogma 由 `tools/patch-code.py` 写入 `tq/code.ccp`（10 个客户端 shim，含 `infobubbles` 特性面板排序，加 4 条 HUD 常量补丁 + `fighterInvCont.pyj` 刷新，原条目备份在 `_evejs_orig_*`，可 `--restore` 还原）。装配窗口：普通舰船与普通 rack 走原版 `SlotAdder` 不动；巴哈姆特级外圈高/中/低前 8 槽与原 3 个改装件槽恢复原版尺寸/位置（44×54、半径 239），巴哈姆特独有额外 8×3 槽与额外 3 个改装件槽放内圈（约 0.78 尺寸、半径约 167、内圈 pitch 宽度保护），两圈径向间隙 24px。`infobubbles` 对 990023 把加达里泰坦操作显示在米玛塔尔泰坦操作上方；超大型巡航导弹/鱼雷爆炸半径 -19%/级。",
+    "服务端：`loader.js` 启动时向 `referenceData` 注入 `itemTypes` / `shipTypes` / `typeDogma` / `shipDogmaAttributes`，并在内存创建独立服务端效果定义；`dogmaService.js` 源码补丁对 990023 已装配模块合并 Show Info 有效值（护盾扩展 attr72 / 甲板 attr1159），并且仅对 990030 在 typeDogma 无 attr38 时不把 inventory capacity 冒充容量属性（不影响普通模块的原版容量属性注入）；16 槽扩展通过 `lib/racks16-source-patches.js` 顶层 `__evejsMods.register` 改 `liveFittingState.js`（low/med/high 16 项 flag、范围 `[37,52]`/`[65,72]`、`getSlotFlagsForFamily` 仅对 990023 放行 >8 槽）与 `entityDogmaView.js` / `itemStore.js` / `simulationInventoryProjection.js` 范围表；`fighterRuntime.js` 补丁（`racks16-fighter-runtime`）在 `buildFighterRecoveryItemPatch` 补回 `conditionState: normalizeShipConditionState(null)`，铁骑召回铁骑舱/发射管或将铁骑直接收进机库时护盾/装甲/结构恢复满状态（EVE 规则：召回铁骑经 refueling 护盾回满）；不直接改服务端静态文件。",
+    "依赖：`evejs-dafeiyu-armory`（`loadAfter`），武装库负责自制装备与统一客户端基线。"
+  ],
+  "history": [],
+  "id": "evejs-bahamut-titan",
+  "publishedAt": "2026-12-19",
+  "readme": [
+    "巴哈姆特级泰坦（typeID 990023，克隆自勒维亚坦级）：双族泰坦技能（加达里泰坦 3346 / 米玛塔尔泰坦 3345）每级加成，16 个客户端已定义未发布空闲属性位隔离；锁定范围 5300 km 随远距锁定研究实时显示；末日武器 -75% 周期（配技能 V 最终 1 分钟一炮）；铁骑舰载机 +1000% 伤害与 HP 真生效；会战模式 50% 常规速度；结构 3,200,000 HP；低/中/高 16×3 槽位仅巴哈姆特级可用（扩展 flag 写死，避开铁骑管，客户端 HUD/装配窗口与客户端 dogma 全链路补丁）；补齐自制件技能要求表与会战装备/护盾扩展/炮台发射器/末日类舰船加成；全部 21 型 group 588 超武（四型旧末日、长枪/收割者/干扰长枪、玻色、现象发生器等）加入巴哈姆特级装配许可；巴哈姆特级可任意混搭使用 C/M 族及非种族末日武器，同型多件同一末日武器也可装配（上限按 16 高槽）；太空 HUD 高中低 16×3 槽位按新铁骑位置对齐；装配界面原版前 8×3 与 3 个改装件槽回外圈原位，巴哈姆特独有额外 8×3 与 3 个改装件槽放内圈（外圈恢复原状后保持 24px 径向间隙），其他舰船装配圈保持原版；特性面板 990023 加达里泰坦操作置顶，超大型巡航导弹/鱼雷爆炸半径 -19%/级、爆炸速度 +300%/级；铁骑召回铁骑舱/发射管后自动回满盾（仅巴哈姆特级 990023 生效）。 依赖声明补齐 evejs-dafeiyu-armory（同时保留 loadAfter），包内移除陈旧 client-ui/fighterInvCont.pyc（仅保留 .pyj 载荷）。"
+  ],
+  "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
+  "requiresRestart": true,
+  "sha256": "020e680d55a0acf3e362f868bb52ca353064c006feb101dbc755c27734ccd8d3",
+  "sizeBytes": 631911,
+  "tags": [
+    "舰船",
+    "泰坦",
+    "加达里",
+    "米玛塔尔",
+    "旗舰"
+  ],
+  "version": "1.0.45"
+}
