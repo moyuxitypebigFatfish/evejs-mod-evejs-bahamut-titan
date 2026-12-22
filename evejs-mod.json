@@ -5,7 +5,7 @@
     "name": "神秘大肥鱼"
   },
   "category": "玩法",
-  "changelog": "修复了信息面板的文本bug",
+  "changelog": "修复了一些bug",
   "conflicts": [],
   "delisted": false,
   "description": "巴哈姆特级泰坦（typeID 990023，克隆自勒维亚坦级）：双族泰坦技能（加达里泰坦 3346 / 米玛塔尔泰坦 3345）每级加成，16 个客户端已定义未发布空闲属性位隔离；锁定范围 5300 km 随远距锁定研究实时显示；末日武器 -75% 周期（配技能 V 最终 1 分钟一炮）；铁骑舰载机 +1000% 伤害与 HP 真生效；会战模式 50% 常规速度；结构 3,200,000 HP；低/中/高 16×3 槽位仅巴哈姆特级可用（扩展 flag 写死，避开铁骑管，客户端 HUD/装配窗口与客户端 dogma 全链路补丁）；补齐自制件技能要求表与会战装备/护盾扩展/炮台发射器/末日类舰船加成；全部 21 型 group 588 超武（四型旧末日、长枪/收割者/干扰长枪、玻色、现象发生器等）加入巴哈姆特级装配许可；巴哈姆特级可任意混搭使用 C/M 族及非种族末日武器，同型多件同一末日武器也可装配（上限按 16 高槽）；太空 HUD 高中低 16×3 槽位按新铁骑位置对齐；装配界面原版前 8×3 与 3 个改装件槽回外圈原位，巴哈姆特独有额外 8×3 与 3 个改装件槽放内圈（外圈恢复原状后保持 24px 径向间隙），其他舰船装配圈保持原版；特性面板 990023 加达里泰坦操作置顶，超大型巡航导弹/鱼雷爆炸半径 -19%/级、爆炸速度 +300%/级；铁骑召回铁骑舱/发射管后自动回满盾（仅巴哈姆特级 990023 生效）。 依赖声明补齐 evejs-dafeiyu-armory（同时保留 loadAfter），包内移除陈旧 client-ui/fighterInvCont.pyc（仅保留 .pyj 载荷）。装配窗口双圈改为按槽数判定，不再依赖 controller.GetTypeID()，兼容 1130 端及后续客户端。能量栅格输出 attr 11 提升至 7,650,000 MW；船体信息面板删除继承自勒维亚坦级的原版“百折不挠…”引文，顶部大字引文改为自制“如今，我们已经拥有了万众臣服的力量！— 舰队上将·米尼拉·艾希恩”（types 记录 +108/+112 指向 2400453/2400452），简介保留纯自制《告全体合众国公民书》文本。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan/releases/download/v1.0.50/evejs-bahamut-titan-1.0.50.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan/releases/download/v1.0.52/evejs-bahamut-titan-1.0.52.zip"
     }
   ],
   "evejsVersions": [
@@ -41,8 +41,8 @@
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
   "requiresRestart": true,
-  "sha256": "d740c8b53daa444e5befd93808b64992e175908d5cd41b1e68bd1ebc66f9c819",
-  "sizeBytes": 635154,
+  "sha256": "54c8b0b7bd7e0d982e4df605bb39bbfb76d456793b76702e618e772383e69b96",
+  "sizeBytes": 636106,
   "tags": [
     "舰船",
     "泰坦",
@@ -52,5 +52,5 @@
     "新船",
     "巴哈姆特级"
   ],
-  "version": "1.0.50"
+  "version": "1.0.52"
 }
