@@ -5,7 +5,7 @@
     "name": "神秘大肥鱼"
   },
   "category": "舰船",
-  "changelog": "修复了加成问题",
+  "changelog": "适配了1223版本",
   "conflicts": [],
   "delisted": false,
   "description": "巴哈姆特级超级泰坦，是加达里联合大肥鱼研究所开发的新一代超级泰坦。现在！万众臣服！",
@@ -14,13 +14,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan/releases/download/v1.0.55/evejs-bahamut-titan-1.0.55.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan/releases/download/v1.0.58/evejs-bahamut-titan-1.0.58.zip"
     }
   ],
   "evejsVersions": [
     "261125.3",
     "261126.2",
-    "261130.2"
+    "261130.2",
+    "261223.2",
+    "261223.x"
   ],
   "featured": false,
   "highlights": [
@@ -35,14 +37,14 @@
   ],
   "history": [],
   "id": "evejs-bahamut-titan",
-  "publishedAt": "2026-12-23",
+  "publishedAt": "2026-12-25",
   "readme": [
     "巴哈姆特级泰坦是拥有双泰坦技能加成的超旗舰。面板 7 条加达里泰坦操作（展示在米玛塔尔上方）+ 9 条米玛塔尔泰坦操作 + 19 条特有加成；每级加成按角色实际技能等级缩放，技能 0 级时不生效。锁定范围上限 5300 km，面板与实战一致；会战装备（大肥鱼改良型会战装备）、涂装、工业与衍生型继承勒维亚坦级。总览文案采用设定原文。"
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
   "requiresRestart": true,
-  "sha256": "2d2594ac51eadce4f951547b9acd135d73f2b4087faeb04a5972d454da156a28",
-  "sizeBytes": 639359,
+  "sha256": "e2b8dc6286ffc64059e6441583abd69e8aceb775b7fe9564d8b8499af1d131f1",
+  "sizeBytes": 636228,
   "tags": [
     "舰船",
     "泰坦",
@@ -50,5 +52,5 @@
     "米玛塔尔",
     "旗舰"
   ],
-  "version": "1.0.55"
+  "version": "1.0.58"
 }
